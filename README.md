@@ -19,11 +19,11 @@ Ensure Docker is installed and running on your system.
 
 Open your terminal or command prompt, navigate to the project directory, and run the following commands:
 
-terraform init
-terraform plan
-terraform apply -auto-approve
+- `terraform init`
+- `terraform plan`
+- `terraform apply -auto-approve`
 
-terraform destroy -auto-approve (to destroy everything)
+- `terraform destroy -auto-approve` (to destroy everything)
 
 
 You can verify that the Nginx container is running by opening `http://localhost:8080` in your browser after applying the configuration. The container exposes internal port 80 to external port 8080 on your local machine.
